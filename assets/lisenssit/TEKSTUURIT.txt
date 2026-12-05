@@ -1,0 +1,17 @@
+Tekstuurit / Textures
+
+Pintatekstuurit on johdettu Poly Haven -kirjaston CC0 1.0 (Public Domain) -materiaaleista
+(https://polyhaven.com/license, https://creativecommons.org/publicdomain/zero/1.0/).
+Ne on skaalattu, rajattu, sävytetty ja sovitettu 260 mm hirsikerroille skriptillä
+(work/make_tex2.py). CC0 ei vaadi nimeämistä; lähteet kirjataan tähän:
+
+Uudet (K tekstuurit):
+  coated_pine      -> hirsi2_sisa_*  (sisäpuolen hirsipinta), paneeli2_* (katto, lauteet)
+  dark_wood        -> ulko2_*        (ulkoseinän tumma hirsi)
+  wooden_floor_02  -> lattia2_*      (lattia)
+  large_floor_tiles_02 -> laatta2_*  (märkätilojen laatta)
+  concrete_floor_02    -> betoni2_*  (sokkeli)
+
+Aiemmista versioista (myös Poly Haven CC0): deck_*, sora_*, maa_*, suo_*, kuoret ja lehvästöt (birch_*, fir_*, pine_*, kelo_*).
+
+Ohjelmakirjastojen lisenssit: LICENSE-three.txt, LICENSE-suncalc.txt, LICENSE-meshoptimizer.txt (kansiossa assets).
