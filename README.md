@@ -5,8 +5,8 @@ Tarkempi K-versio (**K tarkka**) Siimapolun paritalosta (Ruka, tontti 4). Pyöri
 - [Mobiiliversio](https://tuspek3.github.io/3dmallit/)
 - [Työpöytäversio](https://tuspek3.github.io/3dmallit/tyopoyta/)
 
-Talo, pohja ja tontti ovat samat kuin versiossa K. Tässä versiossa on tarkemmat pintatekstuurit, tarkemmat lähimallit puille ja korkeampi renderöintitarkkuus.
+Talo, pohja ja tontti ovat samat kuin versiossa K. Pinnoissa ja puissa on tarkempi resoluutio. Ulkoseinä on 202 × 260 mm Ryhti-lamellihirttä: näkyvä hirsikerta on 260 mm (ura ulkona sokkelin yläpinnassa, sisällä valmiin lattian tasossa).
 
-Ilman verkkoyhteyttä voi avata selaimessa tiedostot `K_tarkka_mobiili_offline.html` ja `K_tarkka_tyopoyta_offline.html`.
+Ilman verkkoyhteyttä voi avata selaimessa tiedostot `K_hirsi260_mobiili_offline.html` ja `K_hirsi260_tyopoyta_offline.html`.
 
 Tämä on luonnos, ei rakennuslupa-aineisto.
