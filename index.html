@@ -1,0 +1,28 @@
+<!doctype html><html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>K tarkka · Siimapolku — v7j2-paritalo 3D (mobiili)</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><b>K<sup>+</sup></b><span>SIIMAPOLKU · PARITALO<small>Ruka · tontti 4 · v7j2 16,40 × 10,79 · tarkka</small></span></div><div class="btns"><button id="helpToggle" aria-label="Tietoa mallista">ⓘ</button><button id="panelToggle" aria-expanded="false" aria-controls="panel">☷ Valinnat</button></div></header>
+<div id="loading" role="status">Rakennetaan mallia…</div>
+<div id="north" title="Pohjoissuunta"><span>↑</span>P</div>
+<div id="labels" hidden></div>
+<aside id="panel" hidden>
+<h3>Näytä</h3>
+<label><input type="checkbox" id="tg_roof" checked> Katto</label>
+<label><input type="checkbox" id="tg_labels"> Huonenimet</label>
+<label><input type="checkbox" id="tg_trees" checked> Puusto</label>
+<h3>Leikkaus</h3>
+<button id="cutBtn" aria-pressed="false">Katto ja yläosa piiloon</button>
+<div class="row" id="cutRow" hidden><span>Korkeus</span><input type="range" id="cutH" min="0.9" max="2.6" step="0.1" value="2.2"><span id="cutVal">2,2 m</span></div>
+<h3>Valaistus</h3><div class="segment" id="time"><button data-time="morning" aria-pressed="false">Aamu</button><button data-time="day" aria-pressed="true">Päivä</button><button data-time="evening" aria-pressed="false">Ilta</button></div>
+<div class="segment" id="season"><button data-season="spring" aria-pressed="false">Kevät</button><button data-season="summer" aria-pressed="true">Kesä</button><button data-season="autumn" aria-pressed="false">Syksy</button><button data-season="winter" aria-pressed="false">Talvi</button></div>
+<div class="note" id="sunInfo"></div>
+<div class="note"><a href="tyopoyta/">Tarkempi työpöytäversio →</a></div>
+</aside>
+<nav id="views" aria-label="Kuvakulma"><button data-view="tie">Tieltä</button><button data-view="suo">Suolta</button><button data-view="ilma">Ilmasta</button><button data-view="sisa">Sisätilat</button><button data-view="pohja">Pohja</button></nav>
+<dialog id="help"><h2>K tarkka · v7j2-paritalo, sisätilat</h2>
+<p><b>Tarkka versio:</b> renderöinti laitteen täydellä pikselitiheydellä (enintään 3), HD-pintatekstuurit (1024², normaalikartat) myös mobiilissa, varjot (4096²) ja tarkat puumallit 50 m säteellä, kauempana tekstuuroidut puukuvat. Talo, pohja ja tontti ovat samat kuin K:ssa.</p>
+<p>Yhteisen katon alla kaksi asuntoa (A länsi, B itä), runko 16,40 × 10,79 m: 8,066 + 0,268 yhteinen seinä + 8,066. Lattian korko +321,55. Katto 1:4, katteen yp seinälinjalla +3,537, harja +5,587 yhteisen seinän kohdalla, sivuräystäs 0,85 m, ei räystäskannakkeita.</p>
+<p>Olohuoneen W1 on yhtenäinen 2,50 m lasi, ja sen ala- ja yläikkunassa on ohut ristikko. Olohuoneen alaikkunat alkavat ±0,00:sta. Terassilla ei ole kattoa eikä kaidetta. Talon ja tien välissä ei ole puita.</p>
+<p>Vedä kiertääksesi, nipistä zoomataksesi ja siirrä kahdella sormella. <b>Sisätilat</b> piilottaa katon ja leikkaa seinät valitulta korkeudelta. Näin näkyvät huoneet, väliseinät, ovet, ikkunat, saunan lauteet ja kalusteet uusimman pohjan mukaan.</p>
+<p>B:n olohuoneessa on pyöreä kamiina, ja B:n PH+KHH:ssa on toinen WC-istuin. B:n KHH:n ja WC:n ovet aukeavat ulospäin. Alakatot: B:n MH +2,60, saunat +2,30, muut sivuhuoneet +2,60. Olohuoneissa on katteen suuntainen kalteva sisäkatto. Maasto on MML:n 2 m DEM, ja puupaikat ovat versio J:n mallista. Tämä on luonnos, ei rakennuslupa-aineisto.</p>
+<button id="helpClose">Takaisin malliin</button></dialog>
+<div id="draft">K · MOBIILILUONNOS</div>
+<script>window.J_MODE='mobile';window.J_BASE='./';</script><script src="js/app.js"></script></body></html>
