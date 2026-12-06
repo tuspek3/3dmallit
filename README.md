@@ -11,6 +11,6 @@ Uutta: 1,2 m kivilaattapolku vie tieltä ja pysäköinnistä molempiin pääovii
 
 Ilman verkkoyhteyttä voi avata selaimessa tiedostot `K_talvi_mobiili_offline.html` ja `K_talvi_tyopoyta_offline.html`.
 
-**6.12.2026, A-puolen sisustus:** A:n olohuoneen saunanpuoleinen seinä, KHH/WC-seinälinja ja keittiön takaseinä on maalattu harmaanvihreäksi (#44514a, matta; vain huoneen puoli, B pysyy hirsipaneelina). A:n isossa makuuhuoneessa on sumumetsä-tapetti sängynpäädyn seinällä ja uusi 160 × 200 cm parisänky.
+**6.12.2026, A-puolen sisustus:** A:n olohuoneen saunanpuoleinen seinä, KHH/WC-seinälinja ja keittiön takaseinä on maalattu harmaanvihreäksi (#44514a, matta; vain huoneen puoli, B pysyy hirsipaneelina). A:n isossa makuuhuoneessa on sumumetsä-tapetti sängynpäädyn seinällä ja uusi 160 × 200 cm parisänky. Terassilaudat kulkevat pitkittäin julkisivun suuntaisesti. Terassien alta on poistettu harmaa kivitaso; tilalla on puuhelma maahan asti (talon sokkeli seinien alla säilyy).
 
 Tämä on luonnos, ei rakennuslupa-aineisto.
